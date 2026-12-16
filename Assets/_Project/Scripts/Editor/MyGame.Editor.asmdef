@@ -1,0 +1,18 @@
+{
+    "name": "MyGame.Editor",
+    "rootNamespace": "MyGame.Editor",
+    "references": [
+        "MyGame.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -15,12 +15,12 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Player
+  - Enemy
+  - PlayerProjectile
+  - EnemyProjectile
+  - Pickup
+  - Wall
   - 
   - 
   - 
@@ -42,6 +42,27 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1375368570
+    locked: 0
+  - name: Ground
+    uniqueID: 321314266
+    locked: 0
+  - name: Decoration
+    uniqueID: 1262643334
+    locked: 0
+  - name: Characters
+    uniqueID: 1809445908
+    locked: 0
+  - name: Projectiles
+    uniqueID: 1252900937
+    locked: 0
+  - name: Foreground
+    uniqueID: 75366510
+    locked: 0
+  - name: UI
+    uniqueID: 1772860619
     locked: 0
   m_RenderingLayers:
   - Default
