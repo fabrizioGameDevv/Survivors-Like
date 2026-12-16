@@ -151,4 +151,4 @@ Old separators are renamed/removed. `Tilemap_*` names from ProjectSetup are **no
 - **Domain Reload disabled** (`EnterPlayModeOptions.DisableDomainReload`).
 - `.gitkeep` files added to empty folders. `README.md` and `Docs/TODO.md` written (TODO holds the §8 follow-ups).
 - **Verification:** compile 0 errors/warnings; 0 missing scripts in Game.unity and all prefabs; all 5 SO assets load as `MyGame.Data.*`; Play mode enters with 0 errors and enemies spawn.
-- **Not done:** deleting the now-empty old folders (`Assets/Script`, `ScriptableObjects`, `Prefab`, `Scenes`, `Settings`, `Arts`, `Specs`, `ThirdParty/CenarioEInimigos/tileset/TilePallete`). That delete was blocked pending your OK. `_Recovery/` was left in place (not confirmed).
+- Old empty folders (`Assets/Script`, `ScriptableObjects`, `Prefab`, `Scenes`, `Settings`, `Arts`, `Specs`, the pack's empty `TilePallete`) deleted. `_Recovery/` was left in place (not confirmed).
