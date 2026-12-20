@@ -5,6 +5,8 @@ namespace MyGame.Player
 {
     public class PlayerMovement : MonoBehaviour
     {
+        public static PlayerMovement Instance;
+
         private float _moveSpeed;
         private PlayerStats _playerStats;
         public Rigidbody2D rb;
@@ -13,6 +15,7 @@ namespace MyGame.Player
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Awake()
         {
+            Instance = this;
             rb = GetComponent<Rigidbody2D>();
         }
         void Start()
